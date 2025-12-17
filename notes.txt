@@ -1,0 +1,9 @@
+run:
+pip install -r requirements.txt
+and then to create requirements.lock.txt(like package.json)
+pip freeze > requirements.lock.txt
+and if created then run
+pip install -r requirements.lock.txt
+
+for dev dependencies run
+pip install -r requirements-dev.txt
